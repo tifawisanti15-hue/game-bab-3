@@ -1,0 +1,6 @@
+{
+  "name": "Jelajah Pembangunan Indonesia",
+  "description": "Game edukasi interaktif IPS Kelas IX tentang perjalanan pembangunan bangsa Indonesia dari masa Orde Lama, Orde Baru, hingga Reformasi dan Visi Indonesia 2045.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
